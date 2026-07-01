@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR5i0065/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5i0065/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金液還丹印證圖詩
+  date: '2015-08-29 17:54:46.106770'
+  source:
+    repository: kanripo
+    path: KR5i0065
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0065_001-YP-C.yaml, hash: 'sha256:76c3bf6c40accaa1c1337624cd29ea13992d7ce04cfd5de15bb57bb179bae7e7'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0065_001-YP-C.markers.yaml, hash: 'sha256:1f122b32e2af4379403fdb861f96e2e4486d64b69cb0c4d2fcc076d2477162a9'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: YP-C_KR5i0065_17weiji-11-0046b
+    span:
+    - body
+    - 0
+    - 10605
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:fb957f2ce396ce46b994432725b52f3dd136225ef5877ca46ce87daf9ce7846f
